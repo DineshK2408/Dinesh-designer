@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Alex Mercer — Senior UI/UX Designer crafting human-centered digital experiences that are both beautiful and functional." />
+  <meta name="keywords" content="UI/UX Designer, Product Design, User Experience, Portfolio, Mobile App Design, Web Design" />
+  <meta property="og:title" content="Alex Mercer — UI/UX Designer Portfolio" />
+  <meta property="og:description" content="Crafting human-centered digital experiences that are both beautiful and functional." />
+  <title>Dinesh — UI/UX Designer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .brand-palette .color-chip-purple { background: #a855f7; }
+    .brand-palette .color-chip-cyan { background: #06b6d4; }
+    .brand-palette .color-chip-navy { background: #1e1b4b; }
+    .brand-palette .color-chip-light { background: #f8fafc; }
+    .brand-typo .brand-font-bold { font-size: 1.4rem; font-weight: 800; color: white; }
+    .brand-typo .brand-font-regular { font-size: 0.9rem; color: rgba(255, 255, 255, 0.5); }
+  </style>
+</head>
+<body>
+
+  <!-- ========== CURSOR ========== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- ========== PRELOADER ========== -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-content">
+      <div class="preloader-logo">DK</div>
+      <div class="preloader-bar"><div class="preloader-fill"></div></div>
+      <p class="preloader-text">Loading Experience...</p>
+    </div>
+  </div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-text">DK</span>
+        <span class="logo-dot"></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#work" class="nav-link">Work</a></li>
+        <li><a href="#process" class="nav-link">Process</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta" id="nav-cta">Let's Talk</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Available for work
+        </div>
+        <h1 class="hero-title">
+          <span class="line-wrap"><span class="line">Designing Digital</span></span>
+          <span class="line-wrap"><span class="line gradient-text">Experiences</span></span>
+          <span class="line-wrap"><span class="line">That Inspire.</span></span>
+        </h1>
+        <p class="hero-desc">
+          I'm <strong>Dinesh</strong>, a fresher in  UI/UX Designer with a passion for creating intuitive and engaging digital experiences. I specialize in crafting 
+          interfaces that bridge the gap between business goals and user delight.
+        </p>
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary">
+            <span>View My Work</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-ghost">
+            <span>Let's Talk</span>
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num" data-count="3">0</span><span class="stat-sym">+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num" data-count="2">0</span><span class="stat-sym">+</span>
+            <span class="stat-label">projects in progress</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-wrapper">
+          <div class="image-ring ring-1"></div>
+          <div class="image-ring ring-2"></div>
+          <div class="hero-avatar">
+            <div class="avatar-glow"></div>
+               <img src="C:\Users\DINESH\Downloads\MY PORTFOLIO\assets\img.png" alt="Dinesh K">
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ========== MARQUEE ========== -->
+  <div class="marquee-section">
+    <div class="marquee-track">
+      <div class="marquee-content">
+        <span>UI Design</span><span class="sep">✦</span>
+        <span>UX Research</span><span class="sep">✦</span>
+        <span>Prototyping</span><span class="sep">✦</span>
+        <span>Design Systems</span><span class="sep">✦</span>
+        <span>User Testing</span><span class="sep">✦</span>
+        <span>Mobile Apps</span><span class="sep">✦</span>
+        <span>Web Design</span><span class="sep">✦</span>
+        <span>Wireframing</span><span class="sep">✦</span>
+        <!-- Duplicate -->
+        <span>UI Design</span><span class="sep">✦</span>
+        <span>UX Research</span><span class="sep">✦</span>
+        <span>Prototyping</span><span class="sep">✦</span>
+        <span>Design Systems</span><span class="sep">✦</span>
+        <span>User Testing</span><span class="sep">✦</span>
+        <span>Mobile Apps</span><span class="sep">✦</span>
+        <span>Web Design</span><span class="sep">✦</span>
+        <span>Wireframing</span><span class="sep">✦</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-image-wrapper">
+            <div class="about-avatar">
+              <img src="C:\Users\DINESH\Downloads\MY PORTFOLIO\assets\img.png" alt="Dinesh K">
+            </div>
+            <div class="about-badge-1 glass-card">
+              <span class="emoji">🎨</span>
+              <div>
+                <strong>Design Thinking</strong>
+                <p>Human-Centered</p>
+              </div>
+            </div>
+            <div class="about-badge-2 glass-card">
+              <span class="emoji">⚡</span>
+              <div>
+                <strong>Fast Delivery</strong>
+                <p>On-time always</p>
+              </div>
+            </div>
+          </div>
+          <div class="tool-stack">
+            <p>Tools I use daily</p>
+            <div class="tool-icons">
+              <div class="tool-icon" title="Figma">
+                <svg viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="6" fill="#1e1b4b"/><circle cx="15" cy="12" r="3" fill="#a855f7"/><rect x="6" y="3" width="6" height="6" rx="3" fill="#f97316"/><rect x="6" y="9" width="6" height="6" rx="3" fill="#a855f7"/><rect x="6" y="15" width="6" height="6" rx="3" fill="#22c55e"/><rect x="12" y="3" width="6" height="6" rx="3" fill="#ef4444"/></svg>
+                <span>Figma</span>
+              </div>
+              <div class="tool-icon" title="Illustrator">
+                <svg viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="6" fill="#1e1b4b"/><text x="3" y="17" font-size="11" fill="#f12416" font-weight="bold">Ai</text></svg>
+                <span>Illustrator</span>
+              </div>
+              <div class="tool-icon" title="Adobe XD">
+                <svg viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="6" fill="#1e1b4b"/><text x="3" y="17" font-size="11" fill="#f97316" font-weight="bold">Xd</text></svg>
+                <span>Adobe XD</span>
+              </div>
+              <div class="tool-icon" title="Affinity">
+                <svg viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="6" fill="#1e1b4b"/><text x="3" y="17" font-size="11" fill="#f99997" font-weight="bold">Af</text></svg>
+                <span>Affinity</span>
+              </div>
+              <div class="tool-icon" title="Canva">
+                <svg viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="6" fill="#1e1b4b"/><text x="3" y="17" font-size="11" fill="#f57600" font-weight="bold">Ca</text></svg>
+                <span>Canva</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <div class="section-tag">About Me</div>
+          <h2 class="section-title">Turning complex problems into <span class="gradient-text">elegant solutions</span></h2>
+          <p class="about-text">
+            A UI/UX designer who loves to understand how people think and act. 
+            My background helps me bridge the gap between user needs and business goals. 
+            I focus on creating accessible and engaging interfaces. 
+            I enjoy every step of the design process, from initial research to final visual polish.
+          </p>
+          <p class="about-text">
+            I specialize in <strong>product design</strong>, <strong>design systems</strong>, and <strong>user research</strong> 
+            — bridging the gap between business objectives and user needs through empathy and data-driven decisions.
+          </p>
+          <div class="skill-bars">
+            <div class="skill-bar">
+              <div class="skill-info">
+                <span>UI Design</span>
+                <span>96%</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill" data-width="96"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-info">
+                <span>UX Research</span>
+                <span>91%</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill" data-width="91"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-info">
+                <span>Prototyping</span>
+                <span>85%</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-info">
+                <span>Design Systems</span>
+                <span>82%</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill" data-width="82"></div></div>
+            </div>
+          </div>
+          <a href="C:\Users\DINESH\Downloads\MY PORTFOLIO\assets\Dinesh_K Resume.pdf" class="btn btn-primary" target="_blank">
+            <span>Download Resume</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES SECTION ========== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">What I Do</div>
+        <h2 class="section-title">Services I <span class="gradient-text">Offer</span></h2>
+        <p class="section-desc">Comprehensive design solutions that drive growth and create meaningful user experiences.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" id="service-1">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="14" fill="rgba(168,85,247,0.15)"/><rect x="10" y="10" width="28" height="20" rx="3" stroke="#a855f7" stroke-width="2"/><rect x="16" y="34" width="16" height="4" rx="2" fill="#a855f7" opacity="0.6"/><line x1="10" y1="26" x2="38" y2="26" stroke="#a855f7" stroke-width="2"/></svg>
+          </div>
+          <h3>UI Design</h3>
+          <p>Pixel-perfect interfaces that delight users. From wireframes to high-fidelity designs with meticulous attention to detail.</p>
+          <div class="service-tags">
+            <span>Figma</span><span>Design Systems</span><span>Responsive</span>
+          </div>
+          <div class="service-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </div>
+        </div>
+        <div class="service-card" id="service-2">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="14" fill="rgba(6,182,212,0.15)"/><circle cx="24" cy="24" r="10" stroke="#06b6d4" stroke-width="2"/><circle cx="24" cy="24" r="4" fill="#06b6d4" opacity="0.6"/><line x1="24" y1="10" x2="24" y2="14" stroke="#06b6d4" stroke-width="2" stroke-linecap="round"/><line x1="24" y1="34" x2="24" y2="38" stroke="#06b6d4" stroke-width="2" stroke-linecap="round"/><line x1="10" y1="24" x2="14" y2="24" stroke="#06b6d4" stroke-width="2" stroke-linecap="round"/><line x1="34" y1="24" x2="38" y2="24" stroke="#06b6d4" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>UX Research</h3>
+          <p>Data-driven insights from user interviews, usability tests, and analytics to inform design decisions that truly resonate.</p>
+          <div class="service-tags">
+            <span>User Testing</span><span>Analytics</span><span>Interviews</span>
+          </div>
+          <div class="service-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </div>
+        </div>
+        <div class="service-card" id="service-3">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="14" fill="rgba(249,115,22,0.15)"/><rect x="12" y="8" width="14" height="24" rx="3" stroke="#f97316" stroke-width="2"/><rect x="22" y="16" width="14" height="24" rx="3" stroke="#f97316" stroke-width="2" opacity="0.6"/></svg>
+          </div>
+          <h3>Mobile App Design</h3>
+          <p>Native iOS & Android app designs with platform-specific patterns, optimized for touch and delivering seamless experiences.</p>
+          <div class="service-tags">
+            <span>iOS</span><span>Android</span><span>Cross-Platform</span>
+          </div>
+          <div class="service-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </div>
+        </div>
+        <div class="service-card" id="service-4">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="14" fill="rgba(34,197,94,0.15)"/><rect x="8" y="12" width="8" height="8" rx="2" fill="#22c55e" opacity="0.7"/><rect x="20" y="8" width="8" height="8" rx="2" fill="#22c55e"/><rect x="32" y="12" width="8" height="8" rx="2" fill="#22c55e" opacity="0.7"/><rect x="8" y="28" width="8" height="8" rx="2" fill="#22c55e" opacity="0.5"/><rect x="20" y="24" width="8" height="8" rx="2" fill="#22c55e" opacity="0.9"/><rect x="32" y="28" width="8" height="8" rx="2" fill="#22c55e" opacity="0.5"/></svg>
+          </div>
+          <h3>Design Systems</h3>
+          <p>Scalable, maintainable component libraries and design tokens that help teams build consistent products faster.</p>
+          <div class="service-tags">
+            <span>Components</span><span>Tokens</span><span>Documentation</span>
+          </div>
+          <div class="service-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </div>
+        </div>
+        <div class="service-card" id="service-5">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="14" fill="rgba(236,72,153,0.15)"/><path d="M10 38L24 10L38 38" stroke="#ec4899" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 28h16" stroke="#ec4899" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Brand Identity</h3>
+          <p>Cohesive visual identities that communicate your brand's values — from logo design to complete brand guidelines.</p>
+          <div class="service-tags">
+            <span>Logo</span><span>Guidelines</span><span>Typography</span>
+          </div>
+          <div class="service-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </div>
+        </div>
+        <div class="service-card service-cta-card" id="service-6">
+          <div class="cta-content">
+            <div class="cta-emoji">🚀</div>
+            <h3>Have a project in mind?</h3>
+            <p>Let's collaborate and bring your vision to life.</p>
+            <a href="#contact" class="btn btn-primary">Start a Project</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WORK / PORTFOLIO SECTION ========== -->
+  <section class="work" id="work">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Portfolio</div>
+        <h2 class="section-title">Selected <span class="gradient-text">Work</span></h2>
+        <p class="section-desc">A curated showcase of projects that push the boundaries of design and functionality.</p>
+      </div>
+      <div class="work-filters">
+        <button class="filter-btn active" data-filter="all" id="filter-all">All</button>
+        <button class="filter-btn" data-filter="mobile" id="filter-mobile">Mobile App</button>
+        <button class="filter-btn" data-filter="web" id="filter-web">Web App</button>
+        <button class="filter-btn" data-filter="brand" id="filter-brand">Branding</button>
+      </div>
+      <div class="work-grid" id="work-grid">
+        <div class="work-card large" data-category="mobile" id="work-card-1">
+          <div class="work-image">
+            <img src="assets/portfolio_work1.jpg" alt="FinPay Mobile Banking App" loading="lazy" />
+            <div class="work-overlay">
+              <div class="work-overlay-content">
+                <span class="work-tag">Mobile App · UI/UX</span>
+                <h3>FinPay Banking App</h3>
+                <p>A modern banking experience redesigned for Gen Z users with AI-powered insights.</p>
+                <a href="#" class="work-link" id="work-link-1">View Case Study →</a>
+              </div>
+            </div>
+          </div>
+          <div class="work-meta">
+            <div>
+              <h3>FinPay Banking App</h3>
+              <p>Mobile App · 2024</p>
+            </div>
+            <div class="work-tags-row">
+              <span>Figma</span><span>iOS</span><span>FinTech</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-card" data-category="web" id="work-card-2">
+          <div class="work-image">
+            <img src="assets/portfolio_work2.jpg" alt="AnalyticsHub Dashboard" loading="lazy" />
+            <div class="work-overlay">
+              <div class="work-overlay-content">
+                <span class="work-tag">Web App · Dashboard</span>
+                <h3>AnalyticsHub</h3>
+                <p>Enterprise analytics dashboard with real-time data visualization.</p>
+                <a href="#" class="work-link" id="work-link-2">View Case Study →</a>
+              </div>
+            </div>
+          </div>
+          <div class="work-meta">
+            <div>
+              <h3>AnalyticsHub Dashboard</h3>
+              <p>Web App · 2024</p>
+            </div>
+            <div class="work-tags-row">
+              <span>SaaS</span><span>DataViz</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-card" data-category="mobile" id="work-card-3">
+          <div class="work-image">
+            <img src="C:\Users\DINESH\Downloads\Home Feed.jpg" alt="Food delivery App" loading="lazy" />
+            <div class="work-overlay">
+              <div class="work-overlay-content">
+                <span class="work-tag">Mobile App · Food Delivery</span>
+                <h3>Food Delivery app</h3>
+                <p>An immersive food delivery app with real-time tracking and personalized recommendations.</p>
+                <a href="#" class="work-link" id="work-link-3">View Case Study →</a>
+              </div>
+            </div>
+          </div>
+          <div class="work-meta">
+            <div>
+              <h3>Food Delivery app</h3>
+              <p>Mobile App · 2026</p>
+            </div>
+            <div class="work-tags-row">
+              <span>Food</span><span>Android</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-card large" data-category="brand" id="work-card-4">
+          <div class="work-image work-image-custom">
+            <div class="brand-showcase">
+              <div class="brand-logo-demo">
+                <div class="brand-icon">
+                  <svg viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="28" fill="url(#brandGrad)"/><path d="M20 30 L30 20 L40 30 L30 40Z" fill="white" opacity="0.9"/><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="60" y2="60"><stop offset="0%" stop-color="#a855f7"/><stop offset="100%" stop-color="#06b6d4"/></linearGradient></defs></svg>
+                </div>
+                <div class="brand-type">NEXUS</div>
+              </div>
+              <div class="brand-palette">
+                <div class="color-chip color-chip-purple"></div>
+                <div class="color-chip color-chip-cyan"></div>
+                <div class="color-chip color-chip-navy"></div>
+                <div class="color-chip color-chip-light"></div>
+              </div>
+              <div class="brand-typo">
+                <span class="brand-font-bold">Outfit Bold</span>
+                <span class="brand-font-regular">Inter Regular</span>
+              </div>
+            </div>
+            <div class="work-overlay">
+              <div class="work-overlay-content">
+                <span class="work-tag">Branding · Identity</span>
+                <h3>Nexus Brand Identity</h3>
+                <p>Complete visual identity system for a next-gen tech startup.</p>
+                <a href="#" class="work-link" id="work-link-4">View Case Study →</a>
+              </div>
+            </div>
+          </div>
+          <div class="work-meta">
+            <div>
+              <h3>Nexus Brand Identity</h3>
+              <p>Branding · 2023</p>
+            </div>
+            <div class="work-tags-row">
+              <span>Branding</span><span>Logo</span><span>Guidelines</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROCESS SECTION ========== -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">How I Work</div>
+        <h2 class="section-title">My Design <span class="gradient-text">Process</span></h2>
+        <p class="section-desc">A proven methodology that delivers results — every single time.</p>
+      </div>
+      <div class="process-timeline">
+        <div class="process-step" id="process-step-1">
+          <div class="step-number">01</div>
+          <div class="step-content glass-card">
+            <div class="step-icon">🔍</div>
+            <h3>Discover & Research</h3>
+            <p>Deep-dive into user needs, business goals, and market landscape through interviews, surveys, and competitive analysis.</p>
+            <ul class="step-list">
+              <li>User interviews & surveys</li>
+              <li>Competitive analysis</li>
+              <li>Heuristic evaluation</li>
+            </ul>
+          </div>
+        </div>
+        <div class="process-step" id="process-step-2">
+          <div class="step-number">02</div>
+          <div class="step-content glass-card">
+            <div class="step-icon">💡</div>
+            <h3>Define & Strategize</h3>
+            <p>Synthesize research into clear problem statements, user personas, and journey maps to guide the design direction.</p>
+            <ul class="step-list">
+              <li>Affinity mapping</li>
+              <li>User personas</li>
+              <li>Journey mapping</li>
+            </ul>
+          </div>
+        </div>
+        <div class="process-step" id="process-step-3">
+          <div class="step-number">03</div>
+          <div class="step-content glass-card">
+            <div class="step-icon">✏️</div>
+            <h3>Design & Iterate</h3>
+            <p>Rapid ideation through sketches, wireframes, and high-fidelity prototypes, refining through continuous feedback.</p>
+            <ul class="step-list">
+              <li>Wireframing</li>
+              <li>High-fidelity UI</li>
+              <li>Interactive prototypes</li>
+            </ul>
+          </div>
+        </div>
+        <div class="process-step" id="process-step-4">
+          <div class="step-number">04</div>
+          <div class="step-content glass-card">
+            <div class="step-icon">🚀</div>
+            <h3>Test & Launch</h3>
+            <p>Usability testing with real users, developer handoff with detailed specs, and post-launch metrics monitoring.</p>
+            <ul class="step-list">
+              <li>Usability testing</li>
+              <li>Developer handoff</li>
+              <li>Post-launch review</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="section-tag">Contact</div>
+          <h2 class="section-title">Let's Create <span class="gradient-text">Together</span></h2>
+          <p class="contact-desc">
+            Have a project in mind? I'd love to hear about it. Let's schedule a call and discuss how we can 
+            work together to bring your vision to life.
+          </p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">Email</span>
+                <a href="mailto:dinesh24din2002@gmail.com" class="contact-value" id="email-link">dinesh24din2002@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.6 1.2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9a16 16 0 0 0 6 6l1.06-1.06a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">Phone</span>
+                <a href="tel:+91-76038 96254" class="contact-value" id="phone-link">+91-76038 96254</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Vellore, Tamil Nadu, India</span>
+              </div>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-link" id="social-dribbble" aria-label="Dribbble">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm6.36 8.62c-1.18-.42-2.46-.63-3.76-.64.46-1.16.83-2.38 1.09-3.63C17.48 7.59 18.6 8.97 18.36 10.62zm-8.98-5.95c1.02.15 2.02.48 2.97.97-.27 1.18-.63 2.35-1.07 3.45C10.36 8.55 9.2 8.22 8 8.1c-.36-.04-.72-.07-1.08-.08.46-1.65 1.42-3.08 2.46-3.35zM4.65 11.77c1.83.1 3.64.54 5.35 1.27-.37 1.04-.81 2.06-1.31 3.03-1.54-.92-2.78-2.16-3.52-3.66-.17-.2-.34-.42-.52-.64zm2.08 6.37c.76-1.07 1.56-2.15 2.28-3.27 1.27.86 2.71 1.5 4.22 1.88-.64 1.39-1.54 2.71-2.65 3.78-1.48-.44-2.82-1.26-3.85-2.39zm5.74 2.76c1.12-1.15 2.03-2.49 2.72-3.9 1.13.13 2.27.1 3.4-.07-.43 1.73-1.54 3.28-3.03 4.21-.37-.08-.74-.16-1.09-.24zm4.23-5.57c1.08-1.38 1.74-3.07 1.74-4.91 0-.12 0-.24-.01-.36.97-.01 1.92.12 2.84.36-.1 2.12-1.01 4.08-2.43 5.55l-2.14-.64z"/></svg>
+            </a>
+            <a href="#" class="social-link" id="social-behance" aria-label="Behance">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.228 15.01h-2.228v-2.01h2.261c1.878 0 2.003 2.01-.033 2.01zm6.758-2.677h3.018c-.117-1.715-2.73-1.977-3.018 0zm-6.804-1.333h-2.182v-2h2.207c1.694 0 1.715 2 -.025 2zm15.818-1h-7.91v-.5c0-1.713 1.563-2.5 3.045-2.5 1.356 0 2.774.5 3.199 2h-7.334v.5h7.334v.5h-7.334v.5zm-6.01 7h-2.985v-14h2.985v2h-2.985v12zm-9.99 0v-14h5.985c2.286 0 4 1.714 4 4 0 1.143-.429 2.143-1.143 2.857.857.571 1.429 1.571 1.429 2.571 0 2.429-2 4.572-4.571 4.572h-5.7z"/></svg>
+            </a>
+            <a href="#" class="social-link" id="social-linkedin" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper glass-card">
+          <form class="contact-form" id="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Project Type</label>
+              <select id="subject" name="subject">
+                <option value="">Select a service...</option>
+                <option value="ui">UI Design</option>
+                <option value="ux">UX Research</option>
+                <option value="mobile">Mobile App Design</option>
+                <option value="system">Design System</option>
+                <option value="brand">Brand Identity</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="budget">Budget Range</label>
+              <select id="budget" name="budget">
+                <option value="">Select budget range...</option>
+                <option value="5-10k">$5,000 – $10,000</option>
+                <option value="10-25k">$10,000 – $25,000</option>
+                <option value="25-50k">$25,000 – $50,000</option>
+                <option value="50k+">$50,000+</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Project Details</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project, goals, timeline..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+              <span>Send Message</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <div class="form-success" id="form-success">
+              <span>✅ Message sent! I'll get back to you within 24 hours.</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo">
+            <span class="logo-text">DK</span>
+            <span class="logo-dot"></span>
+          </a>
+          <p>Designing digital experiences that inspire, engage, and convert.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Dribbble" id="footer-dribbble">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm6.36 8.62c-1.18-.42-2.46-.63-3.76-.64.46-1.16.83-2.38 1.09-3.63C17.48 7.59 18.6 8.97 18.36 10.62z"/></svg>
+            </a>
+            <a href="#" aria-label="Behance" id="footer-behance">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 7h-7v-2h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14H18.1c.19 1.822 1.828 2.332 3.23 1.629C21.943 16.602 22.5 16 22.5 16l1.226 1zm-9.998-3.834h4.755c-.128-1.836-1.347-2.173-2.355-2.173-1.028 0-2.252.448-2.4 2.173z"/></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn" id="footer-linkedin">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-nav">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#home" id="footer-home">Home</a></li>
+            <li><a href="#about" id="footer-about">About</a></li>
+            <li><a href="#work" id="footer-work">Portfolio</a></li>
+            <li><a href="#process" id="footer-process">Process</a></li>
+            <li><a href="#contact" id="footer-contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services" id="footer-ui">UI Design</a></li>
+            <li><a href="#services" id="footer-ux">UX Research</a></li>
+            <li><a href="#services" id="footer-mobile">Mobile Apps</a></li>
+            <li><a href="#services" id="footer-systems">Design Systems</a></li>
+            <li><a href="#services" id="footer-brand-link">Branding</a></li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Stay in Touch</h4>
+          <p>Get design insights and tips delivered to your inbox.</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" id="newsletter-email" placeholder="Enter your email" />
+            <button type="submit" id="newsletter-btn" aria-label="Subscribe">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Dinesh. All rights reserved. Crafted with ❤️ &amp; ☕</p>
+        <p>Available for new projects · <a href="dinesh24din2002@gmail.com" id="footer-email">dinesh24din2002@gmail.com</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
